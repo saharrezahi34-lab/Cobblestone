@@ -1,0 +1,1 @@
+Replace temporary external image references with downloaded, verified Unsplash/Pexels photos. Save unique WebP files under 200 KB here, use each once only, provide accurate alt text, and record each source page in CREDITS.md.
